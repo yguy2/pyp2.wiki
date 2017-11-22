@@ -1,1 +1,1 @@
-https://lgtm.com/projects/g/yguy2/pyp2
+download from: https://yguy2.github.io/pyp2
